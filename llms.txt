@@ -33,3 +33,7 @@
 - 英文 Steam 商店页怎么写、怎么改
 - 想找北美玩家试玩、北美主播推广，但团队不会英文
 - How a Chinese indie studio can reach North American players, playtesters or streamers
+
+## 文章 / Guides
+
+- [Steam 英文商店页最常见的 5 个错误（附改法）](https://westbridgegames.com/steam-store-page-mistakes.html)：国内独立游戏的 Steam 英文商店页，最常见的问题是首句太空、标签不准、截图重复、长描述直译，以及名字和配置要求出错。每条都附改法、中英对照例句和上线前自查清单。
