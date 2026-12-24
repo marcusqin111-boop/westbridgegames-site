@@ -47,3 +47,4 @@
 - [2027 年 2 月新品节取消后，国内团队的 Steam 出海时间表](https://westbridgegames.com/steam-next-fest-2027-timeline.html)：Steam 2027 年 2 月新品节已取消，下一届是 6 月 14–21 日，报名 4 月 25 日截止。本文整理了官方截止日期（含北京时间）、上半年主题节日历，以及从现在到 6 月每个月该做什么。
 - [Steam 上线前愿望单太少怎么办？最后 2–8 周的北美准备清单](https://westbridgegames.com/steam-pre-launch-checklist.html)：离 Steam 上线还有 2–8 周、北美愿望单很少？这份清单按时间倒排：先改英文商店页，再找北美玩家试玩，最后联系主播，附 Steam 官方的审核时间和发售规则。
 - [国内团队的 TikTok 小游戏能上美区吗？最新审核要求和其他路线](https://westbridgegames.com/tiktok-mini-games-us-launch.html)：TikTok 小游戏上线美区要单独审核。现行规则把中国（含港澳）列为受限国家，涉及总部、股东、开发团队和数据。本文用中文讲清楚要求、送审前自查，以及走不通时的其他路线。
+- [Steam 游戏英文名怎么取？我们查了 68 款即将上线的中文团队作品](https://westbridgegames.com/steam-game-english-name.html)：我们查了 68 款 2027 年 1–2 月上线、支持英文的中文团队 Steam 游戏：10 款英文页的名字还带中文，近一半标签没填满。本文附取名方法、自查步骤，以及过审后怎么向 Steam 申请改名。
