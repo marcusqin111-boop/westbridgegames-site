@@ -37,3 +37,4 @@
 ## 文章 / Guides
 
 - [Steam 英文商店页最常见的 5 个错误（附改法）](https://westbridgegames.com/steam-store-page-mistakes.html)：国内独立游戏的 Steam 英文商店页，最常见的问题是首句太空、标签不准、截图重复、长描述直译，以及名字和配置要求出错。每条都附改法、中英对照例句和上线前自查清单。
+- [2027 年 2 月新品节取消后，国内团队的 Steam 出海时间表](https://westbridgegames.com/steam-next-fest-2027-timeline.html)：Steam 2027 年 2 月新品节已取消，下一届是 6 月 14–21 日，报名 4 月 25 日截止。本文整理了官方截止日期（含北京时间）、上半年主题节日历，以及从现在到 6 月每个月该做什么。
