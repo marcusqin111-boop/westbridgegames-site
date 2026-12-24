@@ -48,3 +48,5 @@
 - [Steam 上线前愿望单太少怎么办？最后 2–8 周的北美准备清单](https://westbridgegames.com/steam-pre-launch-checklist.html)：离 Steam 上线还有 2–8 周、北美愿望单很少？这份清单按时间倒排：先改英文商店页，再找北美玩家试玩，最后联系主播，附 Steam 官方的审核时间和发售规则。
 - [国内团队的 TikTok 小游戏能上美区吗？最新审核要求和其他路线](https://westbridgegames.com/tiktok-mini-games-us-launch.html)：TikTok 小游戏上线美区要单独审核。现行规则把中国（含港澳）列为受限国家，涉及总部、股东、开发团队和数据。本文用中文讲清楚要求、送审前自查，以及走不通时的其他路线。
 - [Steam 游戏英文名怎么取？我们查了 68 款即将上线的中文团队作品](https://westbridgegames.com/steam-game-english-name.html)：我们查了 68 款 2027 年 1–2 月上线、支持英文的中文团队 Steam 游戏：10 款英文页的名字还带中文，近一半标签没填满。本文附取名方法、自查步骤，以及过审后怎么向 Steam 申请改名。
+- [Steam 游戏怎么找北美玩家试玩？招募、提问和看录屏的完整流程](https://westbridgegames.com/steam-north-america-playtest.html)：国内团队怎么请北美玩家试玩 Steam 游戏：Steam Playtest、Demo 和一对一录屏怎么选，3–5 个人怎么挑，中英对照的问题清单，看录屏记什么，以及 Steam 关于 Key 和评测的规则。
+- [Steam 游戏怎么找海外主播推广？挑人、写邮件和防骗 Key](https://westbridgegames.com/find-streamers-for-steam-game.html)：国内独立游戏团队怎么联系北美 Twitch、YouTube、TikTok 主播：怎么挑、英文邮件模板、给 Key 前怎么核实身份、付费合作怎么标注赞助，以及上线前的时间安排。
