@@ -51,5 +51,6 @@
 - [Steam 游戏怎么找北美玩家试玩？招募、提问和看录屏的完整流程](https://westbridgegames.com/steam-north-america-playtest.html)：国内团队怎么请北美玩家试玩 Steam 游戏：Steam Playtest、Demo 和一对一录屏怎么选，3–5 个人怎么挑，中英对照的问题清单，看录屏记什么，以及 Steam 关于 Key 和评测的规则。
 - [Steam 游戏怎么找海外主播推广？挑人、写邮件和防骗 Key](https://westbridgegames.com/find-streamers-for-steam-game.html)：国内独立游戏团队怎么联系北美 Twitch、YouTube、TikTok 主播：怎么挑、英文邮件模板、给 Key 前怎么核实身份、付费合作怎么标注赞助，以及上线前的时间安排。
 - [Steam 商店页英文翻译多少钱？诊断、改写和整游本地化怎么选](https://westbridgegames.com/steam-store-page-translation.html)：Steam 商店页翻译成英文要花多少钱？本文列出诊断、改写、整游本地化的价格和区别，教你数清楚要翻哪些内容，用中英例句说明直译和改写差在哪里，并附找译者前的自查清单。
+- [Steam 个人日历怎么上？愿望单 7000 的说法已经过时](https://westbridgegames.com/steam-personal-calendar.html)：2026 年 6 月起，Steam“热门即将推出”的门槛大幅提高，小团队更该看个人日历：没有最低愿望单要求，但要提前 60 天定好发售日，上线前两周内不要延期。附中文规则整理和检查清单。
 - [Steam 与小游戏出海北美攻略大全](https://westbridgegames.com/guides.html)：全部攻略的目录。
 - [English overview](https://westbridgegames.com/en.html)：WestBridge Games is a Los Angeles–based service for Chinese indie studios: English Steam page reviews and rewrites, playtests with North American players, and streamer outreach.

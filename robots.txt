@@ -22,5 +22,13 @@ User-agent: Bytespider
 Allow: /
 User-agent: Baiduspider
 Allow: /
+User-agent: Baiduspider-render
+Allow: /
+User-agent: Sogou web spider
+Allow: /
+User-agent: 360Spider
+Allow: /
+User-agent: YisouSpider
+Allow: /
 
 Sitemap: https://westbridgegames.com/sitemap.xml
